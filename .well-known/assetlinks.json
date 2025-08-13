@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.codemontechristo.bora",
+    "sha256_cert_fingerprints":
+    ["87:3B:CF:D9:F2:C0:82:18:7D:B3:68:C3:67:21:29:2B:BF:0A:67:B9:B4:BC:A0:54:E3:AF:98:9E:A2:98:F9:3D"]
+  }
+}]
